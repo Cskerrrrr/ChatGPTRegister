@@ -1,0 +1,1 @@
+("undefined"!=typeof self?self:globalThis).MultiPageKiroTimeouts=function(){const e=18e4;function n(e,n){const o=Math.floor(Number(e));return Number.isInteger(o)&&o>0?o:n}return{DEFAULT_KIRO_PAGE_LOAD_TIMEOUT_MS:e,normalizeKiroPageLoadTimeoutMs:function(o,t=18e4){return n(o,n(t,e))}}}();
