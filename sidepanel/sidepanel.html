@@ -1448,9 +1448,35 @@
             <div class="data-row" id="row-signup-method" style="display:none;">
               <span class="data-label">注册方式</span>
               <div id="signup-method-group" class="choice-group" role="group" aria-label="注册方式">
-                <button type="button" class="choice-btn" data-signup-method="email" hidden aria-hidden="true">邮箱注册</button>
+                <button type="button" class="choice-btn" data-signup-method="email">邮箱注册</button>
                 <button type="button" class="choice-btn" data-signup-method="phone">手机号注册</button>
               </div>
+            </div>
+            <div class="data-row" id="row-k12-mailbox-pool" style="display:none;">
+              <span class="data-label">K12账号池</span>
+              <textarea id="input-k12-mailbox-pool" class="data-textarea mono" rows="5"
+                placeholder="email----password----client_id----refresh_token&#10;name@outlook.com----password----client-id----refresh-token"
+                autocomplete="off" spellcheck="false"></textarea>
+            </div>
+            <div class="data-row" id="row-k12-graph-scope" style="display:none;">
+              <span class="data-label">Graph Scope</span>
+              <input type="text" id="input-k12-graph-scope" class="data-input mono"
+                placeholder="offline_access https://graph.microsoft.com/Mail.Read https://graph.microsoft.com/User.Read" />
+            </div>
+            <div class="data-row" id="row-k12-workspace-ids" style="display:none;">
+              <span class="data-label">workspaceIds</span>
+              <textarea id="input-k12-workspace-ids" class="data-input mono" rows="3"
+                placeholder="每行一个 workspaceId，或用逗号分隔"
+                autocomplete="off" spellcheck="false"></textarea>
+            </div>
+            <div class="data-row" id="row-k12-mailbox-allow-reuse" style="display:none;">
+              <span class="data-label">账号复用</span>
+              <label class="toggle-switch" for="input-k12-mailbox-allow-reuse" title="开启后账号池邮箱不会被标记为已用">
+                <input type="checkbox" id="input-k12-mailbox-allow-reuse" />
+                <span class="toggle-switch-track" aria-hidden="true">
+                  <span class="toggle-switch-thumb"></span>
+                </span>
+              </label>
             </div>
             <div class="data-row" id="row-phone-signup-relogin-after-bind-email" style="display:none;">
               <span class="data-label">绑定后重登</span>
