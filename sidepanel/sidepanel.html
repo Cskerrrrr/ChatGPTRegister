@@ -278,15 +278,6 @@
         <span class="data-label">默认代理</span>
         <input type="text" id="input-sub2api-default-proxy" class="data-input" placeholder="留空则不使用代理；或填写代理名称 / ID" />
       </div>
-      <div class="data-row" id="row-plugin-activation" style="display:none;">
-        <span class="data-label">插件CDK</span>
-        <div class="data-inline plugin-activation-inline">
-          <input type="password" id="input-plugin-activation-cdk" class="data-input" placeholder="输入插件激活CDK"
-            autocomplete="off" />
-          <button id="btn-plugin-activation" class="btn btn-outline btn-sm data-inline-btn" type="button">激活</button>
-          <span id="display-plugin-activation-status" class="plugin-activation-status" aria-live="polite">未激活</span>
-        </div>
-      </div>
       <div class="data-row" id="row-codex2api-url" style="display:none;">
         <span class="data-label">Codex2API</span>
         <input type="text" id="input-codex2api-url" class="data-input"
@@ -415,6 +406,15 @@
           <input type="password" id="input-password" class="data-input data-input-with-icon"
             placeholder="账户密码，留空则自动生成" />
           <button id="btn-toggle-password" class="input-icon-btn" type="button" aria-label="显示密码" title="显示密码"></button>
+        </div>
+      </div>
+      <div class="data-row" id="row-plugin-activation">
+        <span class="data-label">插件CDK</span>
+        <div class="data-inline plugin-activation-inline">
+          <input type="password" id="input-plugin-activation-cdk" class="data-input" placeholder="输入插件激活CDK"
+            autocomplete="off" />
+          <button id="btn-plugin-activation" class="btn btn-outline btn-sm data-inline-btn" type="button">激活</button>
+          <span id="display-plugin-activation-status" class="plugin-activation-status" aria-live="polite">未激活</span>
         </div>
       </div>
       <div class="data-row" id="row-plus-mode">
@@ -1448,7 +1448,7 @@
             <div class="data-row" id="row-signup-method" style="display:none;">
               <span class="data-label">注册方式</span>
               <div id="signup-method-group" class="choice-group" role="group" aria-label="注册方式">
-                <button type="button" class="choice-btn" data-signup-method="email" hidden aria-hidden="true">邮箱注册</button>
+                <button type="button" class="choice-btn" data-signup-method="email">邮箱注册</button>
                 <button type="button" class="choice-btn" data-signup-method="phone">手机号注册</button>
               </div>
             </div>
